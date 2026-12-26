@@ -32,10 +32,19 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/dhirendra1501/Leetcode_Problem/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/dhirendra1501/Leetcode_Problem/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/dhirendra1501/Leetcode_Problem/tree/master/0152-maximum-product-subarray) |
 ## Binary Search
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/dhirendra1501/Leetcode_Problem/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/dhirendra1501/Leetcode_Problem/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+## Math
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/dhirendra1501/Leetcode_Problem/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/dhirendra1501/Leetcode_Problem/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
